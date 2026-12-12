@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COCORANG GAMES · 코코랑 게임즈</title>
+<meta name="description" content="가입 없이 바로 즐기는 작고 재밌는 웹 놀이를 만듭니다. 우리학교 전투력 측정기, 말랑마을 심리테스트.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="COCORANG GAMES · 코코랑 게임즈">
+<meta property="og:description" content="가입 없이 바로 즐기는 작고 재밌는 웹 놀이">
+<meta property="og:url" content="https://cocoranggames.com/">
+<meta property="og:image" content="https://cocoranggames.com/assets/power.jpg">
+<link rel="canonical" href="https://cocoranggames.com/">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff7ef;--card:#fff;--ink:#2b2320;--mute:#6e625b;--line:#f0e2d5;--co:#ff6b5a;--co2:#ffb347;--mint:#3cc8a8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.brand{font-family:Jua,sans-serif;font-weight:400;letter-spacing:-.01em}
+header{position:sticky;top:0;z-index:5;background:rgba(255,247,239,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:9px;font-size:21px;text-decoration:none}
+.brand svg{width:32px;height:32px}
+nav{display:flex;gap:4px}
+nav a{text-decoration:none;font-size:15px;color:var(--mute);padding:6px 10px;border-radius:999px}
+nav a:hover{background:#fff;color:var(--ink)}
+.hero{padding:64px 0 40px;text-align:center}
+.hero .badge{display:inline-block;font-size:13px;font-weight:700;color:var(--co);background:#ffe6e1;padding:4px 12px;border-radius:999px}
+.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.2;margin:16px 0 14px}
+.hero h1 em{font-style:normal;color:var(--co)}
+.hero p{max-width:560px;margin:0 auto;color:var(--mute);font-size:17px}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:26px}
+.dots i{width:12px;height:12px;border-radius:50%;background:var(--co);animation:b 1.6s ease-in-out infinite}
+.dots i:nth-child(2){background:var(--co2);animation-delay:.2s}.dots i:nth-child(3){background:var(--mint);animation-delay:.4s}
+@keyframes b{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+section{padding:36px 0}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
+.sh h2{font-size:30px;margin:0}
+.sh span{color:var(--mute);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 24px rgba(120,70,40,.06);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(120,70,40,.12)}
+.card img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;background:#eee}
+.card .in{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags b{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:#f6efe8;color:var(--mute)}
+.tags b.hot{background:#ffe6e1;color:var(--co)}
+.card h3{font-size:24px;margin:0}
+.card p{margin:0;color:var(--mute)}
+.card .go{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:#fff;background:var(--ink);padding:11px 18px;border-radius:14px}
+.card .go:hover{background:var(--co)}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.about div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.about .ic{font-size:28px}
+.about h3{font-size:20px;margin:6px 0 4px}
+.about p{margin:0;color:var(--mute);font-size:15px}
+.contact{background:var(--ink);color:#fff;border-radius:28px;padding:34px 28px;text-align:center}
+.contact h2{font-size:28px;margin:0 0 8px}
+.contact p{margin:0 0 18px;color:#d8cfc9}
+.contact a{display:inline-block;text-decoration:none;background:var(--co);color:#fff;font-weight:700;padding:12px 20px;border-radius:14px}
+footer{padding:36px 0 48px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+footer a{text-decoration:none;font-weight:700}
+@media(max-width:520px){nav a.hide{display:none}.hero{padding:44px 0 26px}.sh h2{font-size:26px}}
+@media(prefers-reduced-motion:reduce){.dots i{animation:none}.card{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#ff6b5a"/><circle cx="25" cy="30" r="5" fill="#fff"/><circle cx="41" cy="30" r="5" fill="#fff"/><path d="M23 42q9 7 18 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="50" cy="14" r="5" fill="#ffb347"/></svg>COCORANG GAMES</a>
+  <nav><a href="#play">콘텐츠</a><a class="hide" href="#about">소개</a><a href="#contact">문의</a></nav>
+</div></header>
+
+<main>
+<div class="hero wrap">
+  <span class="badge">가입 없이 바로 시작</span>
+  <h1>잠깐의 쉬는 시간을<br><em>재밌게</em> 만드는 웹 놀이</h1>
+  <p>코코랑 게임즈는 링크 하나로 친구, 반, 학교가 함께 즐길 수 있는 작은 게임과 심리테스트를 만듭니다. 앱 설치도, 회원가입도 필요 없어요.</p>
+  <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+</div>
+
+<section id="play"><div class="wrap">
+  <div class="sh"><h2>지금 즐길 수 있어요</h2><span>2개의 콘텐츠</span></div>
+  <div class="grid">
+    <article class="card">
+      <img src="assets/power.jpg" alt="우리학교 전투력 측정기: 방패와 치킨 그림, 1등 하면 치킨 쏜다" width="1200" height="630" loading="lazy">
+      <div class="in">
+        <div class="tags"><b class="hot">이벤트 2027.3.15 – 4.4</b><b>학교 대항전</b><b>서울 초등학교</b></div>
+        <h3>⚔️ 우리학교 전투력 측정기</h3>
+        <p>서울 초등학교 611곳이 겨루는 클릭 배틀! 우리 학교와 반을 고르고 방패를 연타해 전투력을 올려요. 반 친구들이 함께할수록 단합 보너스가 붙고, 서울 1등 학교의 1등 반에는 치킨 파티를 보내드려요.</p>
+        <a class="go" href="https://power.cocoranggames.com/">배틀 참여하기 →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="assets/mallang.jpg" alt="말랑마을 심리테스트: 귀여운 동물 친구들" width="1200" height="630" loading="lazy">
+      <div class="in">
+        <div class="tags"><b class="hot">심리테스트</b><b>3가지 테스트</b><b>16가지 결과</b></div>
+        <h3>🌰 말랑마을 심리테스트</h3>
+        <p>나는 말랑마을의 어떤 친구일까? 몇 가지 상황 질문에 답하면 나와 닮은 동물 친구를 알려줘요. 성격, 연애, 단톡방 테스트가 있고 결과 카드를 친구에게 공유할 수 있어요.</p>
+        <a class="go" href="https://mbti.cocoranggames.com/">테스트 해보기 →</a>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="sh"><h2>우리가 지키는 것</h2></div>
+  <div class="about">
+    <div><span class="ic">🔗</span><h3>링크 하나로 시작</h3><p>앱 설치나 회원가입 없이 브라우저에서 바로 즐길 수 있게 만들어요.</p></div>
+    <div><span class="ic">🛡️</span><h3>개인정보는 최소로</h3><p>이름이나 연락처 없이 놀 수 있어요. 꼭 필요한 정보만 받고, 쓰임이 끝나면 지워요.</p></div>
+    <div><span class="ic">🤝</span><h3>함께할수록 재밌게</h3><p>혼자보다 친구, 반, 학교가 함께할 때 더 즐거운 콘텐츠를 고민해요.</p></div>
+    <div><span class="ic">📱</span><h3>어떤 화면에서도</h3><p>작은 폰부터 폴더블, 태블릿, PC까지 편하게 보이도록 다듬어요.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact">
+    <h2>문의 · 제휴</h2>
+    <p>콘텐츠 이용, 개인정보, 제휴 관련 문의는 메일로 보내주세요.</p>
+    <a href="mailto:cocoranggames@gmail.com">cocoranggames@gmail.com</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 COCORANG GAMES</span>
+  <span><a href="privacy.html">개인정보처리방침</a></span>
+</div></footer>
+</body>
+</html>
