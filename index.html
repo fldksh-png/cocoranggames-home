@@ -25,7 +25,7 @@ a{color:inherit}
 h1,h2,h3,.brand{font-family:Jua,sans-serif;font-weight:400;letter-spacing:-.01em}
 header{position:sticky;top:0;z-index:5;background:rgba(255,247,239,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{display:flex;align-items:center;gap:9px;font-size:21px;text-decoration:none}
+.brand{white-space:nowrap;display:flex;align-items:center;gap:9px;font-size:21px;text-decoration:none}
 .brand svg{width:32px;height:32px}
 nav{display:flex;gap:4px}
 nav a{text-decoration:none;font-size:15px;color:var(--mute);padding:6px 10px;border-radius:999px}
@@ -46,7 +46,7 @@ section{padding:36px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 24px rgba(120,70,40,.06);transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(120,70,40,.12)}
-.card img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;background:#eee}
+.card img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;background:#eee}
 .card .in{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags b{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:#f6efe8;color:var(--mute)}
@@ -63,11 +63,11 @@ section{padding:36px 0}
 .contact{background:var(--ink);color:#fff;border-radius:28px;padding:34px 28px;text-align:center}
 .contact h2{font-size:28px;margin:0 0 8px}
 .contact p{margin:0 0 18px;color:#d8cfc9}
-.contact a{display:inline-block;text-decoration:none;background:var(--co);color:#fff;font-weight:700;padding:12px 20px;border-radius:14px}
+.contact a{display:inline-block;max-width:100%;overflow-wrap:anywhere;text-decoration:none;background:var(--co);color:#fff;font-weight:700;padding:12px 20px;border-radius:14px}
 footer{padding:36px 0 48px;color:var(--mute);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
 footer a{text-decoration:none;font-weight:700}
-@media(max-width:520px){nav a.hide{display:none}.hero{padding:44px 0 26px}.sh h2{font-size:26px}}
+@media(max-width:520px){.contact a{font-size:15px;padding:12px 14px}nav a.hide{display:none}.brand{font-size:18px}.sh span{display:none}.contact{padding:28px 18px}.hero{padding:44px 0 26px}.sh h2{font-size:26px}}
 @media(prefers-reduced-motion:reduce){.dots i{animation:none}.card{transition:none}}
 </style>
 </head>
