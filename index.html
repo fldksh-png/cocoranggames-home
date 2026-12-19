@@ -12,7 +12,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-0TQ9F4QE3G');</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://cocoranggames.com/#org","name":"코코랑게임즈","alternateName":["COCORANG GAMES","코코랑 게임즈"],"url":"https://cocoranggames.com/","logo":"https://cocoranggames.com/assets/logo.svg","email":"cocoranggames@gmail.com"},
+{"@type":"Organization","@id":"https://cocoranggames.com/#org","name":"코코랑게임즈","alternateName":["COCORANG GAMES","코코랑 게임즈"],"url":"https://cocoranggames.com/","logo":"https://cocoranggames.com/assets/logo.png","email":"cocoranggames@gmail.com"},
 {"@type":"WebSite","@id":"https://cocoranggames.com/#site","name":"코코랑게임즈","alternateName":"COCORANG GAMES","url":"https://cocoranggames.com/","inLanguage":"ko","publisher":{"@id":"https://cocoranggames.com/#org"}},
 {"@type":"ItemList","name":"코코랑게임즈 콘텐츠","itemListElement":[
 {"@type":"ListItem","position":1,"name":"직장 빌런 퇴치소","url":"https://office-villain.cocoranggames.com/"},
@@ -29,7 +29,8 @@
 <meta property="og:image" content="https://cocoranggames.com/assets/power.jpg">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6638542684443591" crossorigin="anonymous"></script>
 <link rel="canonical" href="https://cocoranggames.com/">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
@@ -44,11 +45,12 @@ h1,h2,h3,.brand{font-family:Jua,sans-serif;font-weight:400;letter-spacing:-.01em
 header{position:sticky;top:0;z-index:5;background:rgba(255,247,239,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .brand{white-space:nowrap;display:flex;align-items:center;gap:9px;font-size:21px;text-decoration:none}
-.brand svg{width:32px;height:32px}
+.brand img{width:40px;height:40px;display:block}
 nav{display:flex;gap:4px}
 nav a{text-decoration:none;font-size:15px;color:var(--mute);padding:6px 10px;border-radius:999px}
 nav a:hover{background:#fff;color:var(--ink)}
 .hero{padding:64px 20px 40px;text-align:center}
+.hero .hlogo{width:132px;height:132px;margin:0 auto 14px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.12));animation:fl 3.2s ease-in-out infinite}@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 .hero .badge{display:inline-block;font-size:13px;font-weight:700;color:var(--co);background:#ffe6e1;padding:4px 12px;border-radius:999px}
 .hero h1{font-size:clamp(34px,6vw,56px);line-height:1.2;margin:16px 0 14px}
 .hero h1 em{font-style:normal;color:var(--co)}
@@ -91,12 +93,13 @@ footer a{text-decoration:none;font-weight:700}
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#ff6b5a"/><circle cx="25" cy="30" r="5" fill="#fff"/><circle cx="41" cy="30" r="5" fill="#fff"/><path d="M23 42q9 7 18 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="50" cy="14" r="5" fill="#ffb347"/></svg>COCORANG GAMES</a>
+  <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="40" height="40">COCORANG GAMES</a>
   <nav><a href="#play">콘텐츠</a><a class="hide" href="#about">소개</a><a href="#contact">문의</a></nav>
 </div></header>
 
 <main>
 <div class="hero wrap">
+  <img class="hlogo" src="assets/logo.svg" alt="코코랑게임즈 로고" width="132" height="132"><br>
   <span class="badge">가입 없이 바로 시작</span>
   <h1>오늘 쌓인 거,<br>여기서 <em>웃고 털어요</em></h1>
   <p>회사의 그분, 우리 반, 라디오 속 레전드 사연까지. 코코랑게임즈는 우리 일상의 이야기를 링크 하나로 바로 즐기는 놀이로 만들어요. 앱 설치도, 회원가입도 필요 없어요.</p>
