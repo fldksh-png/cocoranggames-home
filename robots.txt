@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://cocoranggames.com/sitemap.xml
+
+#DaumWebMasterTool:a38479c294938ab416e698ffb301b17a25268a3a066d7792e2cd777ebaeb32ca:arGxi2t6C59i6ialfzgqEw==
