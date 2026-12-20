@@ -376,7 +376,7 @@ body = '''<h1>코코랑 게임즈 소개</h1>
 <li>개인정보 보호책임자: 운영팀 (담당: Thomas)</li>
 <li>문의·제휴·사연 제보: <a href="mailto:cocoranggames@gmail.com">cocoranggames@gmail.com</a></li>
 </ul>
-<p>보내 주신 메일은 영업일 기준 2~3일 안에 답장드려요.</p>
+<p>보내 주신 메일은 최대한 빠르게 확인해서 답장드릴게요.</p>
 </div>
 '''
 URLS.append(page('about.html', '코코랑 게임즈 소개 · COCORANG GAMES', '코코랑 게임즈(COCORANG GAMES)는 링크 하나로 바로 즐기는 웹게임과 사연툰을 만드는 제작팀입니다. 만드는 콘텐츠와 지키는 원칙, 운영 정보를 소개합니다.', body,
