@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>코코랑 게임즈 COCORANG GAMES · 가입 없이 바로 하는 웹게임·심리테스트</title>
 <meta name="description" content="코코랑 게임즈(COCORANG GAMES)는 앱 설치·회원가입 없이 링크 하나로 바로 즐기는 웹게임을 만듭니다. 직장 빌런 퇴치소, 라디오 레전드 사연툰, 우리학교 전투력 측정기, 말랑마을 심리테스트.">
-<meta name="keywords" content="코코랑 게임즈,코코랑 게임즈,COCORANG GAMES,직장 빌런 퇴치소,우리학교 전투력 측정기,말랑마을 심리테스트,라디오 레전드 사연툰,사연툰,웹게임,무료 웹게임,심리테스트,스트레스 해소 게임">
+<meta name="keywords" content="코코랑 게임즈,COCORANG GAMES,직장 빌런 퇴치소,우리학교 전투력 측정기,말랑마을 심리테스트,라디오 레전드 사연툰,사연툰,웹게임,무료 웹게임,심리테스트,스트레스 해소 게임">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="naver-site-verification" content="97f20564254bb4ab6e0df907d822478ed10f653c" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0TQ9F4QE3G"></script>
@@ -61,7 +61,7 @@ nav a:hover{background:#fff;color:var(--ink)}
 section{padding:36px 0}
 .sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
 .sh h2{font-size:30px;margin:0}
-.sh span{color:var(--mute);font-size:14px}
+.sh span,.sh a{color:var(--mute);font-size:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 24px rgba(120,70,40,.06);transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(120,70,40,.12)}
@@ -88,12 +88,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-betw
 footer a{text-decoration:none;font-weight:700}
 @media(max-width:520px){.contact a{font-size:15px;padding:12px 14px}nav a.hide{display:none}.brand{font-size:18px}.sh span{display:none}.contact{padding:28px 18px}.hero{padding:44px 20px 26px}.sh h2{font-size:26px}}
 @media(prefers-reduced-motion:reduce){.dots i{animation:none}.card{transition:none}}
+.card .more{font-size:14px;color:var(--mute);text-decoration:underline;text-underline-offset:3px;align-self:flex-start}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.notes a{display:block;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;text-decoration:none;color:var(--ink)}
+.notes a b{display:block;font-family:Jua,sans-serif;font-weight:400;font-size:18px;margin-bottom:6px}
+.notes a span{font-size:14px;color:var(--mute);line-height:1.6}
+.faq{background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 22px}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}.faq details:last-child{border:0}
+.faq summary{cursor:pointer;font-weight:700}.faq p{margin:8px 0 0;color:var(--mute);line-height:1.7}
+@media(max-width:420px){nav a{padding:6px 7px;font-size:14px}}
+footer .links{display:flex;flex-wrap:wrap;gap:12px}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="46" height="46">COCORANG GAMES</a>
-  <nav><a href="#play">콘텐츠</a><a class="hide" href="#about">소개</a><a href="#contact">문의</a></nav>
+  <nav><a href="#play">콘텐츠</a><a href="/notes/">노트</a><a class="hide" href="/about">소개</a><a href="#contact">문의</a></nav>
 </div></header>
 
 <main>
@@ -110,10 +120,11 @@ footer a{text-decoration:none;font-weight:700}
     <article class="card">
       <img src="assets/villain.jpg" alt="직장 빌런 퇴치소: 사무실에 선 부장 캐릭터와 참교육 대상 도장" width="1200" height="630" loading="lazy">
       <div class="in">
-        <div class="tags"><b class="hot">직장인 스트레스 해소</b><b>3D 연타 게임</b><b>엔딩 16개</b></div>
+        <div class="tags"><b class="hot">직장인 스트레스 해소</b><b>3D 연타 게임</b><b>엔딩 19개</b></div>
         <h3>🔥 직장 빌런 퇴치소</h3>
         <p>우리 회사 그분, 여기서 참교육해 드려요. 직급과 말버릇까지 똑같이 만들고 찰싹·꿀밤·서류 산사태로 연타! 도파민 기술과 히든 엔딩을 모으고, 결과 카드를 동료에게 카톡으로 보내보세요.</p>
         <a class="go" href="https://office-villain.cocoranggames.com/">참교육하러 가기 →</a>
+        <a class="more" href="/games/office-villain">자세히 보기 · 플레이 방법</a>
       </div>
     </article>
     <article class="card">
@@ -123,6 +134,7 @@ footer a{text-decoration:none;font-weight:700}
         <h3>📻 라디오 레전드 사연툰</h3>
         <p>라디오에 들어온 레전드 사연을 목소리와 효과음이 있는 사연툰으로 각색했어요. 첫 사연은 짝사랑 오빠에게 고백받던 그 순간, 하필 배에서 신호가 온 이야기. 끝까지 보고 단톡방에 투척해 보세요.</p>
         <a class="go" href="https://toon.cocoranggames.com/">사연 보러 가기 →</a>
+        <a class="more" href="/games/radio-toon">자세히 보기 · 플레이 방법</a>
       </div>
     </article>
     <article class="card">
@@ -132,6 +144,7 @@ footer a{text-decoration:none;font-weight:700}
         <h3>⚔️ 우리학교 전투력 측정기</h3>
         <p>서울 초등학교 611곳이 겨루는 클릭 배틀! 우리 학교와 반을 고르고 방패를 연타해 전투력을 올려요. 반 친구들이 함께할수록 단합 보너스가 붙고, 서울 1등 학교의 1등 반에는 치킨 파티를 보내드려요.</p>
         <a class="go" href="https://power.cocoranggames.com/">배틀 참여하기 →</a>
+        <a class="more" href="/games/school-power">자세히 보기 · 플레이 방법</a>
       </div>
     </article>
     <article class="card">
@@ -141,13 +154,24 @@ footer a{text-decoration:none;font-weight:700}
         <h3>🌰 말랑마을 심리테스트</h3>
         <p>나는 말랑마을의 어떤 친구일까? 몇 가지 상황 질문에 답하면 나와 닮은 동물 친구를 알려줘요. 성격, 연애, 단톡방 테스트가 있고 결과 카드를 친구에게 공유할 수 있어요.</p>
         <a class="go" href="https://mallang.cocoranggames.com/">테스트 해보기 →</a>
+        <a class="more" href="/games/mallang">자세히 보기 · 플레이 방법</a>
       </div>
     </article>
   </div>
 </div></section>
 
+<section id="notes"><div class="wrap">
+  <div class="sh"><h2>코코랑 노트</h2><a href="/notes/">전체 보기 →</a></div>
+  <div class="notes"><a href="/notes/office-stress"><b>퇴근길 10분, 회사에서 쌓인 스트레스 내려놓는 법</b><span>퇴근길에 바로 해 볼 수 있는 작은 습관 다섯 가지</span></a><a href="/notes/noise-neighbor"><b>층간소음, 얼굴 붉히기 전에 먼저 해 볼 것들</b><span>기록, 쪽지 예시, 공식 상담 창구까지</span></a><a href="/notes/psych-test"><b>심리테스트 결과, 어디까지 믿어도 될까?</b><span>바넘 효과와 건강하게 즐기는 법</span></a><a href="/notes/class-together"><b>반 친구들이 함께 웃는 교실 놀이 아이디어</b><span>준비물 없이 하는 단합 놀이 네 가지</span></a><a href="/notes/no-signup"><b>우리가 회원가입 없는 게임을 만드는 이유</b><span>코코랑 게임즈 제작 원칙 이야기</span></a></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="sh"><h2>자주 묻는 질문</h2></div>
+  <div class="faq"><details><summary>정말 무료인가요?</summary><p>네. 모든 콘텐츠는 무료이고 회원가입도 필요 없어요. 화면 일부에 광고가 표시될 수 있어요.</p></details><details><summary>앱을 설치해야 하나요?</summary><p>아니요. 휴대폰이나 PC 브라우저에서 링크만 열면 바로 시작돼요.</p></details><details><summary>개인정보를 수집하나요?</summary><p>이름이나 연락처는 받지 않아요. 자세한 내용은 <a href="/privacy">개인정보처리방침</a>에서 확인할 수 있어요.</p></details><details><summary>사연이나 게임 아이디어를 보낼 수 있나요?</summary><p>물론이에요. cocoranggames@gmail.com으로 보내 주세요. 사연툰으로 각색될 수도 있어요.</p></details></div>
+</div></section>
+
 <section id="about"><div class="wrap">
-  <div class="sh"><h2>우리가 지키는 것</h2></div>
+  <div class="sh"><h2>우리가 지키는 것</h2><a href="/about">회사 소개 →</a></div>
   <div class="about">
     <div><span class="ic">🔗</span><h3>링크 하나로 시작</h3><p>앱 설치나 회원가입 없이 브라우저에서 바로 즐길 수 있게 만들어요.</p></div>
     <div><span class="ic">🛡️</span><h3>개인정보는 최소로</h3><p>이름이나 연락처 없이 놀 수 있어요. 꼭 필요한 정보만 받고, 쓰임이 끝나면 지워요.</p></div>
@@ -167,7 +191,7 @@ footer a{text-decoration:none;font-weight:700}
 
 <footer><div class="wrap">
   <span>© 2026 코코랑 게임즈 COCORANG GAMES</span>
-  <span><a href="privacy.html">개인정보처리방침</a></span>
+  <span class="links"><a href="/about">회사 소개</a><a href="/notes/">코코랑 노트</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="mailto:cocoranggames@gmail.com">문의</a></span>
 </div></footer>
 </body>
 </html>
