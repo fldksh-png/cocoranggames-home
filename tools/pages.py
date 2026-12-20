@@ -8,6 +8,7 @@ HEAD = '''<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-6638542684443591">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
