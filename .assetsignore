@@ -2,3 +2,12 @@
 README.md
 .assetsignore
 tools
+wrangler.jsonc
+wrangler.json
+wrangler.toml
+.gitignore
+.wrangler
+node_modules
+package.json
+package-lock.json
+.dev.vars
