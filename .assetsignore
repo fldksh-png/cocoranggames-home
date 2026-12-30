@@ -11,3 +11,8 @@ node_modules
 package.json
 package-lock.json
 .dev.vars
+
+games/radio-toon.html
+notes/story-toon-making.html
+assets/toon.jpg
+assets/toon2.jpg
